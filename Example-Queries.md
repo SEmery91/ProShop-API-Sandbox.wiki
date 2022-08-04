@@ -14,7 +14,7 @@ query BasicContactsInfo {
 }
 ```
 
-Returns:
+Result:
 ```
 {
   "data": {
@@ -52,7 +52,7 @@ query BasicContactsInfo {
 }
 ```
 
-Returns:
+Result:
 ```
 {
   "data": {
@@ -74,3 +74,4 @@ Returns:
      "totalRecords": 2
     }
 ```
+Hopefully you have more contacts than only 2! If you have more than 20 contacts, you may notice that they aren't all coming through. This is because
