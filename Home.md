@@ -1,8 +1,8 @@
 # Welcome
 
-Welcome to the ProShop-and-GraphQL wiki! The goal of this page is to better understand GraphQL and how it can enhance ProShop.
+Welcome to the ProShop-and-GraphQL wiki! 
 
-Aim of this wiki and repo is to better understand how the ProShop API works, learn more about GraphQL, and build some useful queries!
+The aim of this wiki and repo is to better understand how the ProShop API works, learn more about GraphQL, and build some useful queries!
 
 I don't have a deep background in computer science/ programming, so take any advice with a grain of salt!
 
