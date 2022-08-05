@@ -147,6 +147,20 @@ Basic Contact Data
 }
 ```
 Basic Contact Data for Active Clients
-
+```
+{
+  contacts(filter: {status: ACTIVE}){
+    pageSize
+    records {
+      name
+      companyName
+      type
+      status
+      
+    }
+   totalRecords
+  }
+}
+```
 # Parts Queries
 # COTS Queries
