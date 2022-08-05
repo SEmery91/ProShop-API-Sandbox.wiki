@@ -71,7 +71,9 @@ you will get the following error:
 
 [Stackoverflow question on this error](https://stackoverflow.com/questions/46111514/field-me-of-type-user-must-have-a-selection-of-subfields)
 
-> GraphQL requires that you construct your queries in a way that only returns concrete data. Each field has to ultimately resolve to one or more scalars (or enums). That means you cannot just request a field that resolves to a type without also indicating which fields of that type you want to get back.<br><br>That's what the error message you received is telling you -- you requested a "createdByUser" type, but you didn't tell GraphQL at least one field to get back from that type.<br><br>To fix it, just change your request to include a field such as "id", like this:
+> GraphQL requires that you construct your queries in a way that only returns concrete data. Each field has to ultimately resolve to one or more scalars (or enums). That means you cannot just request a field that resolves to a type without also indicating which fields of that type you want to get back.<br><br>That's what the error message you received is telling you -- you requested a "createdByUser" type, but you didn't tell GraphQL at least one field to get back from that type.
+
+To fix it, just change your request to include a field such as "id", like this:
 ```
 {
   contacts {
