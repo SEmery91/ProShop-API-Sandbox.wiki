@@ -20,5 +20,8 @@ For ProShops documentation on their API, check out the following links:
 [Altair Chrome Extension](https://chrome.google.com/webstore/detail/altair-graphql-client/flnheeellpciglgpaodhkhmapeljopja?hl=en)
 
 If you are using Altair, you can quickly add queries from the docs with just a click of the button!
+1. Click the "Docs" button to load the docs.
+2. Sometimes you need to reload docs, do this by hitting the refresh button next to "Docs".
+3. 
 ![image](https://user-images.githubusercontent.com/64512625/182988541-e6281459-229b-4fef-aa7f-bf12824a5336.png)
 
