@@ -1,3 +1,5 @@
+# Contacts Queries
+
 This query will return the "name" (Unique Id), "companyName" (Company Name), "type" (Type), and "status" (Status) of records in the "Contacts" module.
 
 Query:
