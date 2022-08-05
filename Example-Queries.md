@@ -2,7 +2,7 @@ This query will return the "name" (Unique Id), "companyName" (Company Name), "ty
 
 Query:
 ```
-query BasicContactsInfo {
+{
   contacts {
     records {
       name
@@ -74,4 +74,4 @@ Result:
      "totalRecords": 2
     }
 ```
-Hopefully you have more contacts than only 2! If you have more than 20 contacts, you may notice that they aren't all coming through. This is because
+If you have more than 20 contacts, you may notice that they aren't all coming through. This is because nodes in ProShop GraphQL are limited to sets of a fixed size. This drastically improves performance of the query. By default, the set is limited to 20 records, but we can change this using "
