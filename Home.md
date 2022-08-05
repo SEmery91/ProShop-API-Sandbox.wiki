@@ -21,7 +21,14 @@ For ProShops documentation on their API, check out the following links:
 
 If you are using Altair, you can quickly add queries from the docs with just a click of the button!
 1. Click the "Docs" button to load the docs.
+<br>:heavy_exclamation_mark: Note that Docs can take a while to load!
 2. Sometimes you need to reload docs, do this by hitting the refresh button next to "Docs".
-3. 
+3. Find the Field that you want to build a query for. Here we are making a query for the "Contacts" field.
+4. Hover you mouse next to the field and you will see a "ADD QUERY" button.
+5. Click the button and Altair will create a query for you!
+<br> 📝 Altair will bring in all possible fields for you so you will usually need to edit it down to just what you want.
+6. Sometimes Altair can bring in fields that have issues requiring attention (denoted by squiggly red underline). See the [Common Errors](#Common Errors)
+
+
 ![image](https://user-images.githubusercontent.com/64512625/182988541-e6281459-229b-4fef-aa7f-bf12824a5336.png)
 
