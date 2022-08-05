@@ -1,6 +1,6 @@
 # Understanding Queries
 
-This query will return the "name" (Unique Id), "companyName" (Company Name), "type" (Type), and "status" (Status) of records in the "Contacts" module.
+A simple query to find the Contact ID, Company Name, Type, and Status of ProShop Contacts.
 
 Query:
 ```
@@ -76,8 +76,61 @@ Result:
      "totalRecords": 2
     }
 ```
-If you have more than 20 contacts, you may notice that they aren't all coming through. This is because nodes in ProShop GraphQL are limited to sets of a fixed size. This drastically improves performance of the query. By default, the set is limited to 20 records, but we can change this using "
+If you have more than 20 contacts, you may notice that they aren't all coming through. This is because nodes in ProShop GraphQL are limited to sets of a fixed size. This drastically improves performance of the query. <strong>By default, the set is limited to 20 records</strong>, but we can change this by passing the pageSize argument into our query.
+```
+{
+  contacts(pageSize: 100) {
+    records {
+      name
+      companyName
+      type
+      status
+    }
+   totalRecords
+  }
+}
+```
+The query will now return the top 100 records. 
+
+As with "totalRecords", if we want to see how many records we are viewing, we can use the "pageSize" field.
+```
+{
+  contacts(pageSize: 1) {
+    pageSize
+    records {
+      name
+      companyName
+      type
+      status
+    }
+   totalRecords
+  }
+}
+```
+Result:
+```
+{
+  "data": {
+    "contacts": {
+      "pageSize": 1,
+      "records": [
+        {
+          "companyName": "Adion Systems Inc",
+          "name": "ADI1",
+          "status": "Active",
+          "type": "Client"
+        }
+      ],
+      "totalRecords": 2
+    }
+  }
+}
+```
 
 # Contacts Queries
+Basic Contact Data
+```
+
+```
 # Parts Queries
 # COTS Queries
