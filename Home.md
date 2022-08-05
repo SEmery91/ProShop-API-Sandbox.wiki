@@ -16,8 +16,12 @@ For ProShops documentation on their API, check out the following links:
 
 > Altair GraphQL Client helps you debug GraphQL queries and implementations - taking care of the hard part so you can focus on actually getting things done.
 
+## Resources
+
 [Altair Website](https://altair.sirmuel.design/)<br>
 [Altair Chrome Extension](https://chrome.google.com/webstore/detail/altair-graphql-client/flnheeellpciglgpaodhkhmapeljopja?hl=en)
+
+## One-click Queries
 
 If you are using Altair, you can quickly add queries from the docs with just a click of the button!
 1. Click the "Docs" button to load the docs.
@@ -32,3 +36,63 @@ If you are using Altair, you can quickly add queries from the docs with just a c
 ![image](https://user-images.githubusercontent.com/64512625/182988541-e6281459-229b-4fef-aa7f-bf12824a5336.png)
 
 # Common Errors
+
+## apiError
+```
+{
+  "apiError": "Invalid token"
+}
+```
+This error commonly occurs if your token has expired. API tokens provided by your "beginsession" request will timeout after a set amount of time (generally 5 mins). You will need to request a new API token to continue.
+
+## Expected a selection on object field
+If you run the following query:
+```
+{
+  contacts {
+    records {
+      name
+      createdBy
+    }
+  }
+}
+```
+you will get the following error:
+```
+{
+  "errors": [
+    "Expected a selection on object field createdBy"
+  ]
+}
+```
+[From the docs](https://graphql.org/learn/schema/#scalar-types)
+
+>A GraphQL object type has a name and fields, but at some point those fields have to resolve to some concrete data. That's where the scalar types come in: they represent the leaves of the query.
+
+[Stackoverflow question on this error](https://stackoverflow.com/questions/46111514/field-me-of-type-user-must-have-a-selection-of-subfields)
+
+> GraphQL requires that you construct your queries in a way that only returns concrete data. Each field has to ultimately resolve to one or more scalars (or enums). That means you cannot just request a field that resolves to a type without also indicating which fields of that type you want to get back.<br><br>That's what the error message you received is telling you -- you requested a "createdByUser" type, but you didn't tell GraphQL at least one field to get back from that type.<br><br>To fix it, just change your request to include a field such as "id", like this:
+```
+{
+  contacts {
+    records {
+      name
+      createdBy {id}
+    }
+  }
+}
+```
+or you could get the first and last name of the user like this:
+```
+{
+  contacts {
+    records {
+      name
+      createdBy {
+        firstname, 
+        lastname
+      }
+    }
+  }
+}
+```
