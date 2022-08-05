@@ -77,6 +77,8 @@ Result:
     }
 ```
 If you have more than 20 contacts, you may notice that they aren't all coming through. This is because nodes in ProShop GraphQL are limited to sets of a fixed size. This drastically improves performance of the query. <strong>By default, the set is limited to 20 records</strong>, but we can change this by passing the pageSize argument into our query.
+
+Query:
 ```
 {
   contacts(pageSize: 100) {
@@ -130,7 +132,20 @@ Result:
 # Contacts Queries
 Basic Contact Data
 ```
-
+{
+  contacts{
+    pageSize
+    records {
+      name
+      companyName
+      type
+      status
+    }
+   totalRecords
+  }
+}
 ```
+Basic Contact Data for Active Clients
+
 # Parts Queries
 # COTS Queries
