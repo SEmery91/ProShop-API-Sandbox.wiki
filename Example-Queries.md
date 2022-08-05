@@ -41,7 +41,7 @@ If you want to know how many records are in the contacts module, you could add "
 
 Query:
 ```
-query BasicContactsInfo {
+{
   contacts {
     records {
       name
