@@ -28,7 +28,7 @@ If you are using Altair, you can quickly add queries from the docs with just a c
 5. Click the button and Altair will create a query for you!
 <br> 📝 Altair will bring in all possible fields for you so you will usually need to edit it down to just what you want.
 6. Sometimes Altair can bring in fields that have issues requiring attention (denoted by squiggly red underline). See the [Common Errors](#Common Errors)
-
-
+ 
 ![image](https://user-images.githubusercontent.com/64512625/182988541-e6281459-229b-4fef-aa7f-bf12824a5336.png)
 
+# Common Errors
