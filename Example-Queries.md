@@ -165,3 +165,30 @@ Basic Contact Data for Active Clients
 ```
 # Parts Queries
 # COTS Queries
+# Customer Purchase Orders
+```
+query OutstandingPoValue {
+  customerPOs(pageSize: 1000, pageStart: 1) {
+    pageSize
+    pageStart
+    records {
+      client {name}
+      clientPONumber
+      createdBy {firstName}
+      dateEntered
+      isComplete
+      partsOrdered(pageSize: 100, pageStart: 1){
+        records{
+          quantityOrdered
+          qtyInvoicedFor
+          lineWorkOrder{
+            status
+          }
+        }
+      }
+      totalAmount
+    }
+    totalRecords
+  }
+}
+```
