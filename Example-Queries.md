@@ -147,7 +147,7 @@ Basic Contact Data
   }
 }
 ```
-Basic Contact Data for Active Clients
+Basic contact data for active clients
 ```
 {
   contacts(filter: {status: ACTIVE}){
@@ -163,7 +163,7 @@ Basic Contact Data for Active Clients
   }
 }
 ```
-Get contacts modified after a given time. (Note time is in ISO 8601 format)
+Get active contacts modified after a given time. (Note time is in ISO 8601 format)
 ```
 query getContactInfo {
   contacts(filter: {status:ACTIVE, lastModifiedTime: {greaterThan:"2022-08-04T15:52:40Z"}}) {
