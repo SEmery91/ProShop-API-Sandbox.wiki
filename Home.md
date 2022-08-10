@@ -22,6 +22,10 @@ Requesting a API token from ProShop API server:
 ```
 https://romareng.adionsystems.com/api/beginsession?username=USERNAME&password=PASSWORD
 ```
+You can then request data from the server using the below POST (where <token> is the token you got from the "beginsession" request:
+```
+https://romareng.adionsystems.com/api/graphql?token=<token>
+```
 
 ## Resources
 
