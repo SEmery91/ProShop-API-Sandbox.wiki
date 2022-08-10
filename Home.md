@@ -16,6 +16,13 @@ For ProShops documentation on their API, check out the following links:
 
 > Altair GraphQL Client helps you debug GraphQL queries and implementations - taking care of the hard part so you can focus on actually getting things done.
 
+You can request an API token from the ProShop server using the POST command below. Note that inserting the username and password into the POST command is not best practice and should optimally be embedded in the request itself.
+
+Requesting a API token from ProShop API server:
+```
+https://romareng.adionsystems.com/api/beginsession?username=USERNAME&password=PASSWORD
+```
+
 ## Resources
 
 [Altair Website](https://altair.sirmuel.design/)<br>
