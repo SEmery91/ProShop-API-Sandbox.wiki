@@ -177,6 +177,71 @@ query getContactInfo {
   }
 }
 ```
+# Invoices
+```
+query getBookedInvoices{
+  invoices (filter: {status:BOOKED, lastModifiedTime: {greaterThan: "20200804T155240Z"}}, pageSize:9999999){
+    records{
+      invoiceId
+      invoiceDate
+      status
+      lastModifiedTime
+      items(pageSize:999999){
+        records{
+          accountNumber
+          part{
+            partName
+            partNumber
+          }
+          perLineTaxRate
+          perLineTaxRatePercent
+          partDescription
+          quantity
+          pricePer
+          unit
+          lineItemType
+        }
+      }
+      customerPO{
+        poId
+      }
+    }
+    pageSize
+    totalRecords
+    }
+}
+```
+# Bills
+```
+query getBookedBills {
+  bills (filter: {status:BOOKED, lastModifiedTime: {greaterThan: "20200804T155240Z"}}, pageSize:9999999){
+    pageSize
+    records{
+      billId
+      status
+      supplier{
+        name
+      }
+      items(pageSize: 9999999){
+        pageSize
+        records{
+          accountNumber
+          poItemNumber
+          partDescription
+          pricePer
+          quantity
+          taxType
+          unit
+          purchaseOrder{
+            id
+          }
+        }
+      }
+    }
+    totalRecords
+  }
+}
+```
 # Parts Queries
 # COTS Queries
 # Customer Purchase Orders
