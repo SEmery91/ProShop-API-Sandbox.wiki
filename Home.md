@@ -23,12 +23,16 @@ You can request an API token from the ProShop server using the POST command belo
 
 Requesting a API token from ProShop API server:
 ```
-https://romareng.adionsystems.com/api/beginsession?username=USERNAME&password=PASSWORD
+https://YOURCOMPANY.adionsystems.com/api/beginsession?username=USERNAME&password=PASSWORD
 ```
+Note: I'm using the Altair Chrome Extension in the images below.
+![image](https://user-images.githubusercontent.com/64512625/187612292-b3ba082c-df21-4dd6-83dc-b589e45e3130.png)
+
 You can then request data from the server using the below POST (where <token> is the token you got from the "beginsession" request:
 ```
-https://romareng.adionsystems.com/api/graphql?token=<token>
+https://YOURCOMPANY.adionsystems.com/api/graphql?token=<token>
 ```
+![image](https://user-images.githubusercontent.com/64512625/187613237-b1133cd9-c396-4fb7-9f33-d78bd3aca06b.png)
 
 ## Resources
 
