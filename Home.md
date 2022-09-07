@@ -13,6 +13,24 @@ For ProShops documentation on their API, check out the following link:
 GraphQL Tutorial:
 [GraphQL tutorial](https://graphql.org/learn/)
 
+# Enable API for your ProShop Install
+From the proshop docs:
+
+***
+A new update to the API introducing more restrictive CORS security checks for browser-like environments.
+
+Note that this change does not affect server-to-ProShop communications (so anything that's running outside a browser-like environment is unaffected). However, Electron apps like Altair, for example, are the exception because Electron essentially encapsulates a web browser and behaves like one in certain ways.
+
+Clients will need to add their referring domain (the domain from the url of the page that is making API requests) to the “List of allowed domains able to make API requests. Set to “*” to allow all domains (allowListCORS):” in System Config, Developer Tab, Features.
+
+If Clients are using Altair (our recommended GraphQL client), the domain to add is electron://altair
+***
+![image](https://user-images.githubusercontent.com/64512625/188855189-1bb41406-cadc-4754-bc1c-408b96000365.png)
+
+
+![image](https://user-images.githubusercontent.com/64512625/188855511-72f30fa0-2520-42ee-a26a-d565a6195552.png)
+
+
 # Altair GraphQL Client
 
 > Altair GraphQL Client helps you debug GraphQL queries and implementations - taking care of the hard part so you can focus on actually getting things done.
@@ -114,3 +132,4 @@ or you could get the first and last name of the user like this:
   }
 }
 ```
+***
